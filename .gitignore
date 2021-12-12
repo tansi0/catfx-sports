@@ -1,0 +1,22 @@
+# DB connection — never commit
+connect.php
+
+# API keys / secrets
+*.env
+.env*
+
+# Editor configs
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Deleted pages
+index2.html
+index4.html
+minute.html
+
+# Source maps — generated files
+*.css.map
